@@ -1,9 +1,9 @@
 ![Logo](https://github.com/FacKuSalvatierra/CBA-FLY/blob/main/Logo.jpg?raw=true)
 
-# Bienvenidos a la Wiki de CBA FLY.
+# ¡Bienvenidos a nuestra Wiki!
 
-Esta es la continuación de la Wiki del repositorio [Aerolineas-ISPC](https://github.com/FacKuSalvatierra/Aerolineas-ISPC).
-Aquí llevaremos los registros de las meetings y compilaremos toda la información adicional necesaria.
+Esta es la continuación de la Wiki del repositorio [Aerolineas-ISPC](https://github.com/FacKuSalvatierra/Aerolineas-ISPC).<br>
+Aquí llevaremos los registros de las meetings y compilaremos toda la información adicional necesaria.<br>
 Cada Sprint tendrá el registro de todas las ceremonias de Scrum:
 - *Sprint Planning*, al comienzo de cada Sprint.
 - *Daily Scrums* con las reuniones diarias.
