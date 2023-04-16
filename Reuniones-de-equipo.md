@@ -1,5 +1,11 @@
 ## Sábado 15/04/2023.
-Se realizó vía Google Meet, y tuvo una duración de 45 minutos. Entre los temas tratados de mayor relevancia, se destacan los siguientes: <br>
+Se realizó vía Google Meet, tuvo una duración de 45 minutos y contó con la participación de:
+  - Romina _Rodriguez Moreau_
+  - Facundo _Salvatierra_
+  - Amadeo _Giannantonio_
+
+
+Entre los temas tratados de mayor relevancia, se destacan los siguientes: <br>
 * La importancia de que cada integrante _realice los commits correspondientes_, desde la cuenta declarada en el ISPC.
 * La _elección de Scrum Master_.<br>
 Se resolvió que Facundo Salvatierra sea el Scrum Master y que Elías Giannantonio sea su colaborador directo y quien cumpla el rol de reemplazo, en caso de ser necesario.
