@@ -16,7 +16,7 @@ Se decidió que cada sub-equipo esté compuesto por 2 integrantes, a los fines d
   - Revisión de la documentación IEEE830.
   - Revisión de la estructura web semántica responsiva (RWD).
 
-## Meeting #2 Jueves 20 04 2023
+## Meeting #2 Jueves 20/04/2023
 Se realizó vía Google Meet, tuvo una duración de 1 hora minutos y contó con la participación de:
 - _Rodriguez Moreau_, Romina
 - _Neil_, Candela Iara
