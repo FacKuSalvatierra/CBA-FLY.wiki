@@ -1,4 +1,4 @@
-## Sábado 15/04/2023.
+## Meeting #1 Sábado 15/04/2023
 Se realizó vía Google Meet, tuvo una duración de 45 minutos y contó con la participación de:
   - Romina _Rodriguez Moreau_
   - Facundo _Salvatierra_
