@@ -1,4 +1,4 @@
-![Logo](https://github.com/FacKuSalvatierra/CBA-FLY/blob/main/Logo.jpg?raw=true)
+![Logo](https://github.com/FacKuSalvatierra/CBA-FLY/blob/master/documentacion/Logo.jpg)
 
 # ¡Bienvenidos a nuestra Wiki!
 
