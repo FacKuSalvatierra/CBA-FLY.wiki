@@ -42,8 +42,10 @@ Se realizó vía Google Meet, tuvo una duración de 1 hora y contó con la parti
 - _Romero_, Lucas Emanuel
 - _Colman_, Maximiliano
 - _Salvatierra_, Walter Facundo
+- _Neil_, Candela Iara
 
 Se asientan los miembros que trabajaran en FrontEnd y BackEnd:
+
 -Frontend:
 - _Giannantonio_, Amadeo
 - _Neil_, Candela Iara
@@ -54,3 +56,7 @@ Se asientan los miembros que trabajaran en FrontEnd y BackEnd:
 - _Giannantonio_, Elías
 - _Salvatierra_, Walter Facundo
 - _Rodriguez Moreau_, Romina
+
+Elegimos el diseño del carrito de e-commerce.
+Se revisa la documentación para ver si necesita correcciones.
+Se discute en qué plataformas se va a montar la aplicación (Firebase, Supabase, CleverCloud, Railway, Render, Koyeb)
