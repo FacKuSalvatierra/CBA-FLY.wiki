@@ -43,8 +43,7 @@ Se realizó vía Google Meet, tuvo una duración de 1 hora y contó con la parti
 - _Colman_, Maximiliano
 - _Salvatierra_, Walter Facundo
 
-Se trataron estos temas:
-* Se asientan los miembros que trabajaran en FrontEnd y BackEnd:
+Se asientan los miembros que trabajaran en FrontEnd y BackEnd:
 -Frontend:
 - _Giannantonio_, Amadeo
 - _Neil_, Candela Iara
