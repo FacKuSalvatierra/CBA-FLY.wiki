@@ -39,19 +39,19 @@ Entre los temas tratados de mayor relevancia, se destacan los siguientes: <br>
 
 ## Meeting #3 Sábado 22/04/2023
 Se realizó vía Google Meet, tuvo una duración de 1 hora y contó con la participación de:
-_Romero_, Lucas Emanuel
-_Colman_, Maximiliano
-_Salvatierra_, Walter Facundo
+- _Romero_, Lucas Emanuel
+- _Colman_, Maximiliano
+- _Salvatierra_, Walter Facundo
 
-Se trataron estos temas
-*Se asientan los miembros que trabajaran en FrontEnd y BackEnd:
+Se trataron estos temas:
+* Se asientan los miembros que trabajaran en FrontEnd y BackEnd:
 -Frontend:
-_Giannantonio_, Amadeo
-_Neil_, Candela Iara
-_Romero_, Lucas Emanuel
-_Colman_, Maximiliano
+- _Giannantonio_, Amadeo
+- _Neil_, Candela Iara
+- _Romero_, Lucas Emanuel
+- _Colman_, Maximiliano
 
 -Backend:
-_Giannantonio_, Elías
-_Salvatierra_, Walter Facundo
-_Rodriguez Moreau_, Romina
+- _Giannantonio_, Elías
+- _Salvatierra_, Walter Facundo
+- _Rodriguez Moreau_, Romina
