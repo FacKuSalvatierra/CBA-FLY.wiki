@@ -59,4 +59,8 @@ Se asientan los miembros que trabajaran en FrontEnd y BackEnd:
 
 Elegimos el diseño del carrito de e-commerce.
 Se revisa la documentación para ver si necesita correcciones.
-Se discute en qué plataformas se va a montar la aplicación (Firebase, Supabase, CleverCloud, Railway, Render, Koyeb)
+Se discute en qué plataformas se va a montar la aplicación (Firebase, Supabase, CleverCloud, Railway, Render, Koyeb).
+Se piensa cómo se llevará a cabo la traslación de la página web a una SPA:
+- Primero, pasaremos la página web a una SPA usando Angular
+- Luego, cada mimebro agregará un componente
+- Al final, se revisa que el routing sea correcto
