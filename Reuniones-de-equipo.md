@@ -72,3 +72,5 @@ Se realizó vía Google Meet, tuvo una duración de 1 hora y contó con la parti
 - _Giannantonio_, Elías
 - _Rodriguez Moreau_, Romina
 - _Balduzzi_, Lucas Nicolás 
+
+Se incorporó al compañero nuevo al flujo de trabajo y se informó el progreso general para cada uno.
