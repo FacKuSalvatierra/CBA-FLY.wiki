@@ -64,3 +64,11 @@ Se piensa cómo se llevará a cabo la traslación de la página web a una SPA:
 - Primero, pasaremos la página web a una SPA usando Angular
 - Luego, cada mimebro agregará un componente
 - Al final, se revisa que el routing sea correcto
+
+## Meeting #4 Sábado 29/04/2023
+Se realizó vía Google Meet, tuvo una duración de 1 hora y contó con la participación de:
+- _Romero_, Lucas Emanuel
+- _Salvatierra_, Walter Facundo
+- _Giannantonio_, Elías
+- _Rodriguez Moreau_, Romina
+- _Balduzzi_, Lucas Nicolás 
