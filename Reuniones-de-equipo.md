@@ -74,3 +74,14 @@ Se realizó vía Google Meet, tuvo una duración de 1 hora y contó con la parti
 - _Balduzzi_, Lucas Nicolás 
 
 Se incorporó al compañero nuevo al flujo de trabajo y se informó el progreso general para cada uno.
+
+## Meeting #5 Sábado 06/05/2023
+Se realizó vía Google Meet, tuvo una duración de 2 horas y contó con la participación de:
+- _Romero_, Lucas Emanuel
+- _Salvatierra_, Walter Facundo
+- _Giannantonio_, Elías
+- _Neil_, Candela Iara
+- _Colman_, Maximiliano
+
+Se realizaron varios cambios de código en vivo en el FrontEnd para optimizar la página y hacerla responsive.
+Se empieza a hablar sobre cómo incorporar Django y RestDjango al proyecto.
