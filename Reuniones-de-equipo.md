@@ -85,3 +85,12 @@ Se realizó vía Google Meet, tuvo una duración de 2 horas y contó con la part
 
 Se realizaron varios cambios de código en vivo en el FrontEnd para optimizar la página y hacerla responsive.
 Se empieza a hablar sobre cómo incorporar Django y RestDjango al proyecto.
+
+## Meeting #6 Sábado 20/05/2023
+Se realizó vía Google Meet, tuvo una duración de 2 horas y contó con la participación de:
+- _Salvatierra_, Walter Facundo
+- _Romero_, Lucas Emanuel
+- _Rodriguez Moreau_, Romina
+- _Neil_, Candela Iara
+
+Se establecen los detalles para que el FrontEnd pueda consumir la API.
