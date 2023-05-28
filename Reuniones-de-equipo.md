@@ -95,3 +95,14 @@ Se realizó vía Google Meet, tuvo una duración de 1 hora y contó con la parti
 
 Se establecen los detalles para que el FrontEnd pueda consumir la API.
 Se revisan algunos errores de los commits relacionados con el BackEnd.
+
+## Meeting #7 Domingo 28/05/2023
+Se realizó vía Google Meet, tuvo una duración de 1 hora y contó con la participación de:
+- _Salvatierra_, Walter Facundo
+- _Romero_, Lucas Emanuel
+- _Giannantonio_, Elías
+- _Rodriguez Moreau_, Romina
+- _Balduzzi_, Lucas Nicolás 
+
+Se discuten los pasos a seguir para empezar a conectar el FrontEnd con el BackEnd.
+Se procede a distribuir las actividades entre los compañeros.
