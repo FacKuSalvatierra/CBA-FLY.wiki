@@ -106,3 +106,15 @@ Se realizó vía Google Meet, tuvo una duración de 1 hora y contó con la parti
 
 Se discuten los pasos a seguir para empezar a conectar el FrontEnd con el BackEnd.
 Se procede a distribuir las actividades entre los compañeros.
+
+## Meeting #8 Sábado 10/06/2023
+Se realizó vía Google Meet, tuvo una duración de 1 hora y contó con la participación de:
+- _Rodriguez Moreau_, Romina
+- _Neil_, Candela Iara
+- _Salvatierra_, Walter Facundo
+- _Romero_, Lucas Emanuel
+- _Colman_, Maximiliano
+
+Se dividen entre los 7 integrantes qué cosas van a grabar en el video demo de nuestra página web.
+Pueden explicar funcionalidades, código del frontend y del backend y cómo es la gestión del proyecto.
+Se afinan los últimos detalles en el FrontEnd y el Backend.
